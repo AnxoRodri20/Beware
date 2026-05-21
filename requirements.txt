@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+
+beautifulsoup4
+requests
+httpx
+
+checkdmarc>=5.0.0
+dnspython
+
+transformers
+torch
