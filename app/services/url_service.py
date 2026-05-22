@@ -43,10 +43,12 @@ async def check_url(url_list: list):
             if response.status_code == 200:
                 data = response.json()
                 threats = data.get("matches", [])
-                toret = ""
+                toret = []
                 for threat in threats:
-                    toret += f"URL: {threat['threat']['url']} - Threat Type: {threat['threatType']}\n"
-                
+                    toret.append({
+                        "url": threat['threat']['url'],
+                        "type": threat['threatType']
+                    })
                 return toret
             else:
                 return {"error": f"Google Safe Browsing API error: {response.status_code}"}
