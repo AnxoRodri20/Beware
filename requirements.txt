@@ -9,5 +9,4 @@ httpx
 checkdmarc>=5.0.0
 dnspython
 
-transformers
-torch
+google-genai
