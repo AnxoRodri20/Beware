@@ -45,7 +45,7 @@ Create a `.env` file in the project root or set environment variables in your sh
 
 ```env
 API_KEY_GOOGLE_SAFE_BROWSING=your_google_safe_browsing_key
-GOOGLE_APPLICATION_CREDENTIALS=/path/to/service-account.json
+GOOGLE_APPLICATION_CREDENTIALS=your_google_application_credentials_key
 ```
 
 - `API_KEY_GOOGLE_SAFE_BROWSING`: required for Google Safe Browsing checks.
